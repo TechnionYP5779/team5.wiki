@@ -22,6 +22,11 @@ main ideas were suggested:
    each of team members learns one of the vocal-aids and creates a short wiki that sunmmarizes prospects of using the tool.
 2. We have to choose from the two ideas for the project.
 
+## 2. Working of existing issues and division of new issues between all team members
+
+During the meeting we accomplished some of the existing issues and divided the new ones equally between all of us.
+As part of this topic, all of us installed the Spartnizer pluggin for eclipse and we used it to spartnize the code.
+
  
 
 
