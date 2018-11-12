@@ -44,4 +44,4 @@ As part of this topic, all of us installed the Spartnizer pluggin for eclipse an
 |106||in progress|search & read material about vocal aids: Alexa|
 |107||in progress|search & read material about vocal aids: Google Assistant|
 |108||in progress|search & read material about vocal aids: IBM chat-bot|
-|113||in progress|Create meeting summary page in our Wiki|
+|113|25|finished|Create meeting summary page in our Wiki|
