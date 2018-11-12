@@ -27,8 +27,21 @@ main ideas were suggested:
 During the meeting we accomplished some of the existing issues and divided the new ones equally between all of us.
 As part of this topic, all of us installed the Spartnizer pluggin for eclipse and we used it to spartnize the code.
 
- 
+## 3. Time spent on each issue 
 
-
-   
-
+| issue no. | time spent (in minutes) | status(finished/in progress) | issue title |
+|:---:|:----------------------:|:----------------------------:|:-----------|
+|17| |in progress|tests conform to maven structure |
+|40||in progress|move general purpose code to il.org.spartan.etc|
+|80||in progress|use tdd to develop a fluent api that represents an arithemtical progression over BigInteger|
+|83||in progress|use tdd to define a class that defines a list of pairs of real numbers|
+|91||in progress|Mark all duplicate issues with the label duplicate; this includes closed issues|
+|94||in progress|Use TDD to develop a function iterables.alternate|
+|96||in progress|use TDD to define class angle|
+|97||in progress|read material about vocal aids: Siri,Cortana, Alexa, google assistant, IBM chat-bot|
+|104||in progress|search & read material about vocal aids: Siri|
+|105||in progress|search & read material about vocal aids: Cortana|
+|106||in progress|search & read material about vocal aids: Alexa|
+|107||in progress|search & read material about vocal aids: Google Assistant|
+|108||in progress|search & read material about vocal aids: IBM chat-bot|
+|113||in progress|Create meeting summary page in our Wiki|
