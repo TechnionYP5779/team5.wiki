@@ -50,4 +50,4 @@ As part of this topic, all of us installed the Spartnizer pluggin for eclipse an
 |93|20|finished|remove useless branches|
 |89|30|finished|Clean all warnings|
 |81|50|finished|Refactor use of assertions|
-|79|90|finished|Define class range using tdd|
+|#79|90|finished|Define class range using tdd|
