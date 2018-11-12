@@ -31,7 +31,7 @@ As part of this topic, all of us installed the Spartnizer pluggin for eclipse an
 
 | issue no. | time spent (in minutes) | status(finished/in progress) | issue title |
 |:---:|:----------------------:|:----------------------------:|:-----------|
-|17| |in progress|tests conform to maven structure |
+|17| 200 |finished |tests conform to maven structure |
 |40||in progress|move general purpose code to il.org.spartan.etc|
 |80||in progress|use tdd to develop a fluent api that represents an arithemtical progression over BigInteger|
 |83||in progress|use tdd to define a class that defines a list of pairs of real numbers|
