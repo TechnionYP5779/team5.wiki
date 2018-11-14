@@ -33,27 +33,26 @@ As part of this topic, all of us installed the Spartnizer pluggin for eclipse an
 |:---:|:----------------------:|:----------------------------:|:-----------|
 |17| 200 |finished |tests conform to maven structure |
 |40||in progress|move general purpose code to il.org.spartan.etc|
+|79|90|finished|Define class range using tdd|
 |80|180|finished|use tdd to develop a fluent api that represents an arithemtical progression over BigInteger|
+|81|50|finished|Refactor use of assertions|
 |83|70|in progress|use tdd to define a class that defines a list of pairs of real numbers|
+|89|30|finished|Clean all warnings|
 |91||in progress|Mark all duplicate issues with the label duplicate; this includes closed issues|
+|93|20|finished|remove useless branches|
 |94||in progress|Use TDD to develop a function iterables.alternate|
 |96||in progress|use TDD to define class angle|
 |97||in progress|read material about vocal aids: Siri,Cortana, Alexa, google assistant, IBM chat-bot|
+|101|10|finished|Refactor use of assertions in classes Pair, Int|
+|102|10|finished|refactor use of assertions in interface forget|
+|103|10|finished|refactor use of assertions in enum string|
 |104||in progress|search & read material about vocal aids: Siri|
 |105||in progress|search & read material about vocal aids: Cortana|
 |106||in progress|search & read material about vocal aids: Alexa|
 |107||in progress|search & read material about vocal aids: Google Assistant|
 |108||in progress|search & read material about vocal aids: IBM chat-bot|
-|113|25|finished|Create meeting summary page in our Wiki|
-|111|90|finished|make sure the tests you wrote is spartanized and without warnings|
 |109|60|finished|clean run of tests|
-|93|20|finished|remove useless branches|
-|89|30|finished|Clean all warnings|
-|81|50|finished|Refactor use of assertions|
-|79|90|finished|Define class range using tdd|
-|101|10|finished|Refactor use of assertions in classes Pair, Int|
-|102|10|finished|refactor use of assertions in interface forget|
-|103|10|finished|refactor use of assertions in enum string|
-
+|111|90|finished|make sure the tests you wrote is spartanized and without warnings|
+|113|25|finished|Create meeting summary page in our Wiki|
 
 
