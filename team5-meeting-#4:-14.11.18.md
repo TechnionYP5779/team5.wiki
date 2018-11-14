@@ -20,6 +20,7 @@ We now have to search for clients who will be interested in our idea, so we have
    * Google-Assistant
    * Siri
    * IBM chat-bot
+
    each of team members learns one of the vocal-aids and creates a short wiki that sunmmarizes prospects of using the tool.
 2. Look for adaptations of Alexa's Python API to Java. 
 
