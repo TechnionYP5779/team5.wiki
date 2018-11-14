@@ -34,7 +34,7 @@ As part of this topic, all of us installed the Spartnizer pluggin for eclipse an
 |17| 200 |finished |tests conform to maven structure |
 |40||in progress|move general purpose code to il.org.spartan.etc|
 |80|180|finished|use tdd to develop a fluent api that represents an arithemtical progression over BigInteger|
-|83||in progress|use tdd to define a class that defines a list of pairs of real numbers|
+|83|70|in progress|use tdd to define a class that defines a list of pairs of real numbers|
 |91||in progress|Mark all duplicate issues with the label duplicate; this includes closed issues|
 |94||in progress|Use TDD to develop a function iterables.alternate|
 |96||in progress|use TDD to define class angle|
