@@ -51,3 +51,9 @@ As part of this topic, all of us installed the Spartnizer pluggin for eclipse an
 |89|30|finished|Clean all warnings|
 |81|50|finished|Refactor use of assertions|
 |79|90|finished|Define class range using tdd|
+|101|10|finished|Refactor use of assertions in classes Pair, Int|
+|102|10|finished|refactor use of assertions in interface forget|
+|103|10|finished|refactor use of assertions in enum string|
+
+
+
