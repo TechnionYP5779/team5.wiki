@@ -3,9 +3,9 @@
 
 |Name  | Reviewer |
 | ------------- | ------------- |
-|Shalev||
+|Shalev|Shaked|
 |Igor||
-|Shakev||
+|Shaked|Shalev|
 |Nir||
 |Lior||
 |Or||
