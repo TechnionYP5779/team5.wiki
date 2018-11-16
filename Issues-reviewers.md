@@ -6,6 +6,6 @@
 |Shalev|Shaked|
 |Igor||
 |Shaked|Shalev|
-|Nir||
-|Lior||
+|Nir|Lior|
+|Lior|Nir|
 |Or||
