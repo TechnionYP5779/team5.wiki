@@ -8,7 +8,7 @@ In this section we modeled the project:
 
 The initial model is:
 
-![initial modeling](https://i.imgur.com/4u6700O.jpg)
+![initial modeling](https://i.imgur.com/9iODo1o.jpg)
 
 The main modules are:
 * Parking: an object that represents a parking slot
