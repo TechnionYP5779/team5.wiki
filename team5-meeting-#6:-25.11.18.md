@@ -7,7 +7,8 @@ In this section we modeled the project:
 * discussed about future relevant modules-connections via databases
 
 The initial model is:
-![Parking project: initial modeling](https://ibb.co/JBmcF9m)
+
+![initial modeling](https://i.imgur.com/4u6700O.jpg)
 
 The main modules are:
 * Parking: an object that represents a parking slot
