@@ -13,40 +13,40 @@ One may want to follow the next guide https://alexa-skills-kit-sdk-for-java.read
 
 We add here a list of dependencies required for each Alexa skill project, that should be added to its pom.xml file:
 
-`<dependency>`
-			`<groupId>com.amazon.alexa</groupId>`
-			`<artifactId>ask-sdk</artifactId>`
-			`<version>2.9.2</version>`
-		`</dependency>`
-		`<dependency>`
-			`<groupId>com.amazon.alexa</groupId>`
-			`<artifactId>ask-sdk-core</artifactId>`
-			`<version>2.9.2</version>`
-		`</dependency>`
-		`<dependency>`
-			`<groupId>com.amazon.alexa</groupId>`
-			`<artifactId>ask-sdk-lambda-support</artifactId>`
-			`<version>2.9.2</version>`
-		`</dependency>`
-		`<dependency>`
-			`<groupId>com.amazon.alexa</groupId>`
-			`<artifactId>ask-sdk-servlet-support</artifactId>`
-			`<version>2.9.2</version>`
-		`</dependency>`
-		`<dependency>`
-			`<groupId>com.amazon.alexa</groupId>`
-			`<artifactId>ask-sdk-dynamodb-persistence-adapter</artifactId>`
-			`<version>2.9.2</version>`
-		`</dependency>`
-		`<dependency>`
-			`<groupId>com.amazon.alexa</groupId>`
-			`<artifactId>ask-sdk-apache-client</artifactId>`
-			`<version>2.9.2</version>`
-		`</dependency>`
+`<dependency>`<br>
+        `<groupId>com.amazon.alexa</groupId>`<br>
+	`<artifactId>ask-sdk</artifactId>`<br>
+	`<version>2.9.2</version>`<br>
+`</dependency>`<br><br>
+`<dependency>`<br>
+	`<groupId>com.amazon.alexa</groupId>`<br>
+	`<artifactId>ask-sdk-core</artifactId>`<br>
+	`<version>2.9.2</version>`<br>
+`</dependency>`<br><br>
+`<dependency>`<br>
+	`<groupId>com.amazon.alexa</groupId>`<br>
+	`<artifactId>ask-sdk-lambda-support</artifactId>`<br>
+	`<version>2.9.2</version>`<br>
+`</dependency>`<br><br>
+`<dependency>`<br>
+	`<groupId>com.amazon.alexa</groupId>`<br>
+	`<artifactId>ask-sdk-servlet-support</artifactId>`<br>
+	`<version>2.9.2</version>`<br>
+`</dependency>`<br><br>
+`<dependency>`<br>
+	`<groupId>com.amazon.alexa</groupId>`<br>
+	`<artifactId>ask-sdk-dynamodb-persistence-adapter</artifactId>`<br>
+	`<version>2.9.2</version>`<br>
+`</dependency>`<br><br>
+`<dependency>`<br>
+	`<groupId>com.amazon.alexa</groupId>`<br>
+	`<artifactId>ask-sdk-apache-client</artifactId>`<br>
+	`<version>2.9.2</version>`<br>
+`</dependency>`<br>
 
 ### Intro to basic skills
 
-We decided to get knowing of the skills system by following a basic example, introdued in https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/samples/colorpicker . In this eample the user says what is his favorite color, and the system manages his choices, with options to alternate between them on real-time.This skill can be found in our 'developer skill repo' in Amazon, under the name "team 5 demo".
+We decided to get knowing of the skills system by following a basic example, based on one introdued in https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/samples/colorpicker . In this example the user says what is his favorite color, and the system manages his choices, with options to alternate between them on real-time.This skill can be found in our 'developer skill repo' in Amazon, under the name "team 5 demo".
 **We noticed that the only Java version that the functions of the skills are supported by is Java 8**, so we should ask the course's staff for their permission to keep in Java 8 for this project.
 
 * We've searched for documentations of the following:
@@ -55,6 +55,8 @@ We decided to get knowing of the skills system by following a basic example, int
   * creating an AWS - https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-an-aws-lambda-function.html, on which one can upload a .jar/.zip file of the functions/project to connect it to the desired skill. **We found a very comfortable way to create a .jar file of the project within eclipse, just follow these steps**:
     * configuration step (should be done individually): right-click on project -> _Run as_ -> _Run Configurations_ -> _Maven Build_ -> make sure that the "Base directory" is the correct one, and then in "Goals:" , fill the following command: 
 `org.apache.maven.plugins:maven-assembly-plugin:2.6::assembly -DdescriptorId=jar-with-dependencies package` -> _Apply_ ->_Run_. 
-    * from now on, every tome one wants to create a .jar file of the project: right-click on project -> _Run as_ -> _Maven Build_ . :)
+    * from now on, every time one wants to create a .jar file of the project: right-click on project -> _Run as_ -> _Maven Build_ . :)
  
+Later on, we have played a little with our basic example (didn't change names of files but rather the inner functionality) so it will recognize food instead of colors - we did so in order to get a clue about what kinds of food does Amazon's database contain.
+Right now, we have a problem getting info from Amazon's databases (in making the Slot type a built-in type), so we'll make it an issue and once we solve it we can move on.
   
