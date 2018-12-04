@@ -1,11 +1,11 @@
 ##  General details of our user in Amazon-Alexa:
-We've created an Amazon-developer account in https://developer.amazon.com/alexa with the following acoount properties:
-* Email: team5.yearlyproject@gmail.com
-* Password: *********** (contact Shalev or Shaked for the real one)
+* We've created an Amazon-developer account in https://developer.amazon.com/alexa with the following acoount properties:
+  * Email: team5.yearlyproject@gmail.com
+  * Password: *********** (contact Shalev or Shaked for the real one)
 
-We've created a temporary Amazon Web-service account in https://console.aws.amazon.com with the following account properties:
-* Email: team5.yearlyproject@gmail.com
-* Password: *********** (contact Shalev or Shaked for the real one)
+* We've created a temporary Amazon Web-service account in https://console.aws.amazon.com with the following account properties:
+  * Email: team5.yearlyproject@gmail.com
+  * Password: *********** (contact Shalev or Shaked for the real one)
 
 We need to talk to Itay Dabran about creating a user in the AWS, funded by SSDL.
 
@@ -13,33 +13,48 @@ One may want to follow the next guide https://alexa-skills-kit-sdk-for-java.read
 
 We add here a list of dependencies required for each Alexa skill project, that should be added to its pom.xml file:
 
-<dependency>
-			<groupId>com.amazon.alexa</groupId>
-			<artifactId>ask-sdk</artifactId>
-			<version>2.9.2</version>
-		</dependency>
-		<dependency>
-			<groupId>com.amazon.alexa</groupId>
-			<artifactId>ask-sdk-core</artifactId>
-			<version>2.9.2</version>
-		</dependency>
-		<dependency>
-			<groupId>com.amazon.alexa</groupId>
-			<artifactId>ask-sdk-lambda-support</artifactId>
-			<version>2.9.2</version>
-		</dependency>
-		<dependency>
-			<groupId>com.amazon.alexa</groupId>
-			<artifactId>ask-sdk-servlet-support</artifactId>
-			<version>2.9.2</version>
-		</dependency>
-		<dependency>
-			<groupId>com.amazon.alexa</groupId>
-			<artifactId>ask-sdk-dynamodb-persistence-adapter</artifactId>
-			<version>2.9.2</version>
-		</dependency>
-		<dependency>
-			<groupId>com.amazon.alexa</groupId>
-			<artifactId>ask-sdk-apache-client</artifactId>
-			<version>2.9.2</version>
-		</dependency>
+`<dependency>`
+			`<groupId>com.amazon.alexa</groupId>`
+			`<artifactId>ask-sdk</artifactId>`
+			`<version>2.9.2</version>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>com.amazon.alexa</groupId>`
+			`<artifactId>ask-sdk-core</artifactId>`
+			`<version>2.9.2</version>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>com.amazon.alexa</groupId>`
+			`<artifactId>ask-sdk-lambda-support</artifactId>`
+			`<version>2.9.2</version>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>com.amazon.alexa</groupId>`
+			`<artifactId>ask-sdk-servlet-support</artifactId>`
+			`<version>2.9.2</version>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>com.amazon.alexa</groupId>`
+			`<artifactId>ask-sdk-dynamodb-persistence-adapter</artifactId>`
+			`<version>2.9.2</version>`
+		`</dependency>`
+		`<dependency>`
+			`<groupId>com.amazon.alexa</groupId>`
+			`<artifactId>ask-sdk-apache-client</artifactId>`
+			`<version>2.9.2</version>`
+		`</dependency>`
+
+### Intro to basic skills
+
+We decided to get knowing of the skills system by following a basic example, introdued in https://github.com/alexa/alexa-skills-kit-sdk-for-java/tree/2.0.x/samples/colorpicker . In this eample the user says what is his favorite color, and the system manages his choices, with options to alternate between them on real-time.This skill can be found in our 'developer skill repo' in Amazon, under the name "team 5 demo".
+**We noticed that the only Java version that the functions of the skills are supported by is Java 8**, so we should ask the course's staff for their permission to keep in Java 8 for this project.
+
+* We've searched for documentations of the following:
+  * request handlers  - https://developer.amazon.com/docs/custom-skills/handle-requests-sent-by-alexa.html
+  * class Slot of com.amazon.ask.model.Slot and we encounterd this link: https://medium.com/enpit-developer-blog/alexa-what-are-slots-and-how-to-read-slot-values-ea050047df0c , and we want to check if there are databses of amazone for things like food, which will make the work easier.
+  * creating an AWS - https://developer.amazon.com/docs/custom-skills/host-a-custom-skill-as-an-aws-lambda-function.html, on which one can upload a .jar/.zip file of the functions/project to connect it to the desired skill. **We found a very comfortable way to create a .jar file of the project within eclipse, just follow these steps**:
+    * configuration step (should be done individually): right-click on project -> _Run as_ -> _Run Configurations_ -> _Maven Build_ -> make sure that the "Base directory" is the correct one, and then in "Goals:" , fill the following command: 
+`org.apache.maven.plugins:maven-assembly-plugin:2.6::assembly -DdescriptorId=jar-with-dependencies package` -> _Apply_ ->_Run_. 
+    * from now on, every tome one wants to create a .jar file of the project: right-click on project -> _Run as_ -> _Maven Build_ . :)
+ 
+  
