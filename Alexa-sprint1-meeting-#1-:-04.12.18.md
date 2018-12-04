@@ -1,11 +1,15 @@
+This wiki summarizes the first meeting of working on the Health-care vocal aid project, 
+it was held on Thursday, 04.12.2018, 9AM-16PM.
+We focus out our work on Alexa.
+
 ##  General details of our user in Amazon-Alexa:
 * We've created an Amazon-developer account in https://developer.amazon.com/alexa with the following acoount properties:
   * Email: team5.yearlyproject@gmail.com
-  * Password: *********** (contact Shalev or Shaked for the real one)
+  * Password: *********** (contact Shalev (@shalev-kuba) or Shaked (@shaked-sapir) for the real one)
 
 * We've created a temporary Amazon Web-service account in https://console.aws.amazon.com with the following account properties:
   * Email: team5.yearlyproject@gmail.com
-  * Password: *********** (contact Shalev or Shaked for the real one)
+  * Password: *********** (contact Shalev (@shalev-kuba) or Shaked (@shaked-sapir) for the real one)
 
 We need to talk to Itay Dabran about creating a user in the AWS, funded by SSDL.
 
@@ -59,4 +63,10 @@ We decided to get knowing of the skills system by following a basic example, bas
  
 Later on, we have played a little with our basic example (didn't change names of files but rather the inner functionality) so it will recognize food instead of colors - we did so in order to get a clue about what kinds of food does Amazon's database contain.
 Right now, we have a problem getting info from Amazon's databases (in making the Slot type a built-in type), so we'll make it an issue and once we solve it we can move on.
+
+What we **did** manage to do is:
+* make Alexa to save s couple of food-elements in one session
+* make it announce that food-sequence, with nice-fluent english description
+* created a basis to implement our advanced features on. It worked very nicely, we will upload our work to git's repo soon.
+
   
