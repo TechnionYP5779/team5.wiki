@@ -12,6 +12,7 @@ A lot of tutorials on the Internet.
 * How to add javaFx to eclipse: https://o7planning.org/en/10619/install-efxclipse-into-eclipse
 * How to add javaFx scene builder to eclipse: https://o7planning.org/en/10621/install-javafx-scene-builder-into-eclipse
 * JavaFx turorials: 
+
   https://www.tutorialspoint.com/javafx/
   https://docs.oracle.com/javafx/2/get_started/css.htm
 ## 2. Qt Jambi
