@@ -21,3 +21,7 @@ Qt Jambi is the Qt library made available to Java. It is an officially supported
 * Tutorials & Examples: https://doc.qt.io/archives/qtjambi-4.5.2_01/com/trolltech/qt/qtjambi-examples.html
 * Advantages: Great for those who have experience with Qt standard framework in C++.
 * Disadvantages: Less famous than JavaFX and Swing.
+
+## 3. Swing
+Swing is an API for providing GUI for Java programs. Swing is "lightweight", meaning it is not depending on the platform it's running on. JavaFX is the successor of Swing and contains many improvements over it including a better API making the code shorter and simpler. In addition, according to oracle JavaFX replacing swing as UI library for java and they recommend developers to use it over Swing.  
+https://www.oracle.com/technetwork/java/javafx/overview/faq-1446554.html 
