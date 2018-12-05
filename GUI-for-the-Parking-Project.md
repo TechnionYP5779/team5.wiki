@@ -15,3 +15,4 @@ Qt Jambi is the Qt library made available to Java. It is an officially supported
 * To integrate with ecplise: https://doc.qt.io/archives/qtjambi-4.5.2_01/com/trolltech/qt/qtjambi-eclipse.html
 * Tutorials & Examples: https://doc.qt.io/archives/qtjambi-4.5.2_01/com/trolltech/qt/qtjambi-examples.html
 * Advantages: Great for those who have experience with Qt standard framework in C++.
+* Disadvantages: Less famous than JavaFX and Swing.
