@@ -15,4 +15,17 @@ The DB candidates we will work with:
 
 ## 1. PostgreSQL
 
+## 2. MySQL
+Fast and reliable open source database management system.
+* can be managed using visual web tools
+* trusted system
+* very efficent and fast
+
+Tutorials:
+* add MySQL to eclipse: https://www.zkoss.org/wiki/Setup_MySQL_DB_in_Eclipse
+* usage tutorials: 
+http://zetcode.com/db/mysqljava/
+http://www.vogella.com/tutorials/MySQLJava/article.html
+
+
  
