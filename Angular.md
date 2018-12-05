@@ -1,0 +1,1 @@
+AngularJS is a JavaScript-based open-source front-end web application framework  to address many of the challenges encountered in developing single-page applications. 
