@@ -9,3 +9,9 @@ Has many options for gui programming.
 Improving in all aspects from java previous Swing GUI platform. Improves in animations, effects and event handling.
 Has scene builder for drag and drop build.
 A lot of tutorials on the Internet.
+
+## 2. Qt Jambi
+Qt Jambi is the Qt library made available to Java. It is an officially supported technology aimed at all desktop programmers who want to write rich GUI clients using the Java language, while at the same time taking advantage of Qt's power and efficiency.
+* To integrate with ecplise: https://doc.qt.io/archives/qtjambi-4.5.2_01/com/trolltech/qt/qtjambi-eclipse.html
+* Tutorials & Examples: https://doc.qt.io/archives/qtjambi-4.5.2_01/com/trolltech/qt/qtjambi-examples.html
+* Advantages: Great for those who have experience with Qt standard framework in C++.
