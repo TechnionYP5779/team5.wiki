@@ -14,6 +14,12 @@ Java standard platform api to access databases.
 The DB candidates we will work with:
 
 ## 1. PostgreSQL
+PostgreSQL is a general purpose and object-relational database management system, the most advanced open source database system.
+* Install: https://webcourse.cs.technion.ac.il/236363/Winter2018-2019/hw/WCFiles/PostgreSQL-install%20.pdf?9242
+* Tutorials: https://www.tutorialspoint.com/postgresql/postgresql_java.htm
+             http://www.postgresqltutorial.com/postgresql-jdbc/
+* Examples: http://www.mkyong.com/jdbc/how-do-connect-to-postgresql-with-jdbc-driver-java/
+            http://zetcode.com/java/postgresql/
 
 ## 2. MySQL
 Fast and reliable open source database management system.
