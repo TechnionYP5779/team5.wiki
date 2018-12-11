@@ -22,4 +22,4 @@ Thus, we can now creating a lot of issues and start working on the project. We c
 * implement the database and the table we will work with
 
 # Conclusions
- Eventually, we did not post the issues we have created because we got abort on the project and meanwhile in sprint 1 from now on we will working (All the team) on the Alexa project.
+ Eventually, we did not post the issues we have created because we got abort on the project and meanwhile in sprint 1 from now on we will working (All the team) on the Alexa project. If in the future we will back to the parking project we will continue from here.
