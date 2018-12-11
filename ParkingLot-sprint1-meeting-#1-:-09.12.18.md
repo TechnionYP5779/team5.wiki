@@ -10,3 +10,16 @@ We read the git and ran the project and found it very comfortable to starts with
 # Expand The Project
 
 After we saw the basic example we decided to work with it and we add it to our project (with our original files) and configure it that it would still work. Now we have basic skeleton of a web app that we can expand and start working on it and implementing our logic in it. 
+
+# Creating Issues
+
+Now that we have framework to work with, we just need to find DB to work with and add it to our backend (instead of local data structure we have now) and we have chosen the way in which we will develop our project.
+Thus, we can now creating a lot of issues and start working on the project. We created several issues in the subjects of:
+
+* developing the GUI in the web app
+* manage the session between the client to the server
+* implement the rest of the logic
+* implement the database and the table we will work with
+
+# Conclusions
+ Eventually, we did not post the issues we have created because we got abort on the project and meanwhile in sprint 1 from now on we will working (All the team) on the Alexa project.
