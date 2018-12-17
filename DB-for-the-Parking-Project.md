@@ -33,5 +33,28 @@ Tutorials:
 http://zetcode.com/db/mysqljava/
 http://www.vogella.com/tutorials/MySQLJava/article.html
 
+## 3.Firebase
+mobile and web application development platform
+
+Links:
+
+The DB site:
+https://firebase.google.com
+
+DB guides:
+https://firebase.google.com/docs/admin/setup
+
+Install:
+https://firebase.google.com/docs/database/rest/start
+
+Basic Guide Using Firebase in Java: 
+https://github.com/firebase/quickstart-java
+
+Github that adding Geofire with exact locations:
+https://github.com/firebase/geofire-java
+
+
+
+
 
  
