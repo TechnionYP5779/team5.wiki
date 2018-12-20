@@ -5,4 +5,4 @@ It is user friendly, reduces the coding part and has a lot of options.
 Guides:
 
 https://www.w3schools.com/angular/
-https://docs.angularjs.org/guide
+| https://docs.angularjs.org/guide
